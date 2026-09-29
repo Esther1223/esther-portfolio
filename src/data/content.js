@@ -103,7 +103,7 @@ export const copy = {
       {
         id: 'vision',
         accent: true,
-        category: { zh: '大三專題 · 資訊專題研究（一）', en: 'Junior project · Research Topics in CS (I)' },
+        category: { zh: '大三專題 · 資訊專題研究', en: 'Junior project · Research Topics in CS' },
         name: { zh: '視障智慧輔助系統', en: 'Intelligent Visual Aid System for the Blind' },
         period: { zh: '指導：李忠謀教授', en: 'Advisor: Prof. Lee, G.' },
         lead: {
