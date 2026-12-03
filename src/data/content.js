@@ -478,7 +478,18 @@ export const copy = {
     title: { zh: '工作與實戰經驗', en: 'Where I built these skills' },
     items: [
       {
-        dates: { zh: '2024-09 — 現在', en: 'Sep 2024 — Present' },
+        dates: { zh: '2026-11 — 現在', en: 'Nov 2026 — Present' },
+        org: { zh: 'Garena_新加坡商競舞電競有限公司臺灣分公司', en: 'Garena Technology Private Limited' },
+        role: { zh: 'QA Engineer PT', en: 'QA Engineer PT' },
+        points: [
+          {
+            zh: '擔任兼職 QA Engineer，參與產品品質保證與測試相關工作。',
+            en: 'Working as a part-time QA Engineer on product quality assurance and testing.',
+          },
+        ],
+      },
+      {
+        dates: { zh: '2024-09 — 2026-10-30', en: 'Sep 2024 — Oct 30, 2026' },
         org: { zh: '嘉泰興股份有限公司', en: 'JTX Corporation' },
         role: { zh: '軟體工程師', en: 'Software Engineer' },
         points: [
